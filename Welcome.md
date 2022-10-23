@@ -1,4 +1,4 @@
-# Welcome to the wizsh wiki! 🧙 
+**Welcome to the wizsh wiki! 🧙 **
 
 This project was initially created as a final project for Harvard's CS50 course! Be sure to check out the CS50 course [here](https://learning.edx.org/course/course-v1:HarvardX+CS50+X/home). It was great!
 
