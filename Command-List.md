@@ -1,3 +1,5 @@
+# Shell Commands
+
 | Command     | Command Abbrv. | Description | 
 | ----------- | -------------- | ----------- |
 | help        | h              | print a list of all commands |
@@ -18,3 +20,20 @@
 | rmf         |                | remove a file |
 | rmdir       |                | remove an empty directory |
 | fetch       | f              | perform an HTTP GET request |
+
+# Git Commands
+
+| Command      | Description    | 
+| ------------ | -------------- |
+| git init     | initialize a new repository |
+| git clone    | clone a repository via HTTPS |
+| git status   | print the status of the current working directory |
+| git log      | print the contents of the git log |
+| git branch   | print branches of current repository, create a branch, delete a branch |
+| git checkout | switch the currently checked out branch |
+| git add      | add files to the staging area |
+| git restore  | remove files from the staging area |
+| git commit   | create a commit with files in the staging area |
+| git remote   | list remotes connected to current repository, add a remote, remove a remote |
+| git push     | push new commits to a remote | 
+| git pull     | fetch a remote and merge the changes into HEAD | 
