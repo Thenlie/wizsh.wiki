@@ -12,14 +12,6 @@ There are a lot of improvements to be made so please, open an issue or create a 
 
 ![image](https://user-images.githubusercontent.com/41388783/197922238-59cd24e7-ed90-447e-8565-64c83c485cbf.png)
 
-
-# Table of Contents
-
-1. [Installation](#installation)
-2. [Usage](#usage)
-3. [Contributing](#contributing)
-4. [Libraries](#libraries)
-
 ## Installation
 
 > PREFACE: Wizsh was built on an M1 Mac with no other systems in mind! This means that there are likely issues when attempting to build and run this on any x86 machine. This would be a great issue to contribute to!  
