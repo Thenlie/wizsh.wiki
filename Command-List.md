@@ -1,3 +1,5 @@
+## Filesystem and Misc. Commands
+
 | Command     | Command Abbrv. | Flags         | Description | 
 | ----------- | -------------- | ------------- | ----------- |
 | help        | h              | -h, --help    | print a list of all commands |
@@ -19,7 +21,7 @@
 | rmdir       |                | -h, --help    | remove an empty directory |
 | fetch       | f              | -h, --help    | perform an HTTP GET request |
 
-# Git Commands
+## Git Commands
 
 | Command      | Flags        | Description    | 
 | ------------ | ------------ | -------------- |
