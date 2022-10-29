@@ -19,7 +19,6 @@ There are a lot of improvements to be made so please, open an issue or create a 
 2. [Usage](#usage)
 3. [Contributing](#contributing)
 4. [Libraries](#libraries)
-5. [Questions](#questions)
 
 ## Installation
 
